@@ -1,0 +1,14 @@
+<section class="uk-part-j-summary" aria-label="Approved Document J Planning Check">
+  <h3>Approved Document J Planning Summary ({{ rated_output_kw|floatformat:1 }} kW)</h3>
+  <p>Status: <strong>{% if check.compliant %}Meets Reference Thresholds{% else %}Review Required{% endif %}</strong></p>
+  <dl>
+    <dt>Required Permanent Air Vent (J1 Table 1)</dt>
+    <dd>{{ check.required_vent_area_mm2 }} mm&#178;</dd>
+    <dt>Min Single-Skin Flue Clearance (J4)</dt>
+    <dd>{{ check.min_single_skin_flue_clearance_mm }} mm</dd>
+    <dt>Hearth Thickness Rule (J4)</dt>
+    <dd>{{ check.required_hearth_thickness_rule }}</dd>
+  </dl>
+  <p><small>Contains public sector information from UK Building Regulations Approved Document J (England, 2010 with 2013 and 2022 amendments), licensed under the Open Government Licence v3.0. Wales, Scotland and Northern Ireland maintain separate building standards.</small></p>
+  <p><small>{{ check.disclaimer }}</small></p>
+</section>

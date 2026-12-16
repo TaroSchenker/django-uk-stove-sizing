@@ -1,0 +1,13 @@
+<section class="uk-stove-kw-card" aria-label="UK Stove Output Sizing Summary">
+  <h3>Recommended UK Stove Output</h3>
+  <dl>
+    <dt>Room Volume</dt>
+    <dd>{{ result.room_volume_m3 }} m&#179; (insulation: {{ result.insulation }}, divisor {{ result.coefficient|floatformat:0 }})</dd>
+    <dt>Heat-Loss Demand</dt>
+    <dd>{{ result.point_kw|floatformat:2 }} kW</dd>
+    <dt>Ecodesign Range</dt>
+    <dd>{{ result.recommended_min_kw|floatformat:1 }}&#8211;{{ result.recommended_max_kw|floatformat:1 }} kW</dd>
+  </dl>
+  <p>{{ result.oversizing_note }}</p>
+  <p><small>{{ result.disclaimer }}</small></p>
+</section>

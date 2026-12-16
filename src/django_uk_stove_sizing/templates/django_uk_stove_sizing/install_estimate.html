@@ -1,0 +1,13 @@
+<section class="uk-stove-install-estimate" aria-label="UK Log Burner Installation Cost Estimate">
+  <h3>Illustrative UK Installation Budget ({{ estimate.region_label }})</h3>
+  <p><strong>&#163;{{ estimate.total_low_gbp }}&#8211;&#163;{{ estimate.total_high_gbp }}</strong> (midpoint &#163;{{ estimate.total_mid_gbp }})</p>
+  <dl>
+    <dt>Recommended Output</dt>
+    <dd>{{ estimate.recommended_kw.recommended_min_kw|floatformat:1 }}&#8211;{{ estimate.recommended_kw.recommended_max_kw|floatformat:1 }} kW (point {{ estimate.recommended_kw.point_kw|floatformat:2 }} kW)</dd>
+    <dt>Regional Labour Multiplier</dt>
+    <dd>{{ estimate.regional_multiplier|floatformat:2 }}&#215;</dd>
+    <dt>Data Baseline</dt>
+    <dd>Model {{ estimate.version }} ({{ estimate.data_as_of }})</dd>
+  </dl>
+  <p><small>{{ estimate.disclaimer }}</small></p>
+</section>
